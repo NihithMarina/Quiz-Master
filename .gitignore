@@ -1,0 +1,25 @@
+# Logs
+logs
+*.log
+
+# Node modules (used only for development server)
+node_modules
+
+# Environment files
+*.local
+.env
+.env.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+Thumbs.db
